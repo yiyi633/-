@@ -1,0 +1,32 @@
+.container {
+    width: 450px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+h2 {
+    text-align: center;
+}
+label {
+    display: inline-block;
+    width: 80px;
+    margin: 8px 0;
+}
+input {
+    padding: 4px;
+    width: 220px;
+}
+button {
+    margin-top: 10px;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+.error {
+    color: red;
+}
+a {
+    display: block;
+    margin-top: 15px;
+    text-align: center;
+}
